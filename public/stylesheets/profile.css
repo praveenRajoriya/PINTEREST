@@ -1,0 +1,184 @@
+/* Reset some defaults */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+  color: #fff;
+  overflow-x: hidden;
+}
+
+/* Container styling */
+.container, .contaier {
+  max-width: 1200px;
+  margin: auto;
+  padding: 20px;
+}
+
+/* Profile Info */
+.name {
+  font-size: 2rem;
+  margin: 0;
+  animation: fadeInDown 1s ease forwards;
+}
+
+.username {
+  color: #ccc;
+  margin-top: 5px;
+  animation: fadeInDown 1s ease forwards;
+}
+
+.tagline, .description {
+  margin: 10px 0;
+  animation: fadeInUp 1s ease forwards;
+}
+
+/* Buttons */
+.button {
+  display: inline-block;
+  margin: 10px 10px 0 0;
+  padding: 10px 20px;
+  background: #00b4db;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 30px;
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: fadeIn 1s ease forwards;
+}
+
+.button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+}
+
+/* Upload Form */
+form {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 30px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  max-width: 400px;
+  margin: 30px auto;
+  animation: fadeIn 1s ease forwards;
+  transform: translateY(20px);
+  opacity: 0;
+}
+
+form.visible {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+/* Text input and file input */
+form input[type="text"],
+form input[type="file"] {
+  width: 100%;
+  padding: 12px 15px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.1);
+  color: #fff;
+  font-size: 1rem;
+  transition: background 0.3s, transform 0.3s, box-shadow 0.3s;
+}
+
+form input[type="text"]:focus,
+form input[type="file"]:focus {
+  background: rgba(255,255,255,0.2);
+  transform: scale(1.02);
+  box-shadow: 0 0 10px #00b4db;
+  outline: none;
+}
+
+/* Submit button */
+form input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 25px;
+  background: linear-gradient(45deg, #00b4db, #0083b0);
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+form input[type="submit"]:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* Cards grid */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+}
+
+/* Individual Card */
+.card {
+  background: #1c1c1c;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.5);
+  transform: scale(0.95);
+  opacity: 0;
+  transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.card.visible {
+  transform: scale(1);
+  opacity: 1;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.card:hover img {
+  transform: scale(1.1);
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-tittle {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+/* Animations */
+@keyframes fadeInDown {
+  from { opacity:0; transform: translateY(-20px); }
+  to { opacity:1; transform: translateY(0); }
+}
+
+@keyframes fadeInUp {
+  from { opacity:0; transform: translateY(20px); }
+  to { opacity:1; transform: translateY(0); }
+}
+
+@keyframes fadeIn {
+  from { opacity:0; }
+  to { opacity:1; }
+}

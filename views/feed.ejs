@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheets/feed.css">
+</head>
+    
+<body>
+  <!-- Navigation Bar -->
+  <nav>
+    <div class="logo">MyPortfolio</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger">
+      <div class="line"></div>
+      <div class="line"></div>
+      <div class="line"></div>
+    </div>
+  </nav>
+
+  <!-- Sections -->
+  <section id="home">
+    <h1>Welcome to My Portfolio</h1>
+    <h1 class="name"> Hi , I AM <%=user.fullname%></h1>
+
+    <p>Creative Developer & Designer</p>
+
+  </section>
+
+  <section id="about">
+    <!-- <h2>About Me</h2>
+    <p>Hi, I’m a Full-Stack Developer specializing in building high-quality web applications. I have experience with JavaScript, React, Node.js, and MongoDB. I’m dedicated to writing clean, maintainable code and designing intuitive user experiences. My goal is to create solutions that make a positive impact..</p>
+    <p>Hello! I’m a Computer Science graduate and an enthusiastic developer. I enjoy working with modern web technologies like HTML, CSS, JavaScript, and React. I’m constantly learning and looking for opportunities to grow my skills by working on real-world projects.
+
+</p> -->
+<!-- new lines -->
+<style>
+    body {
+      font-family: Arial, sans-serif;
+     
+      padding: 20px;
+      text-align: center;
+    }
+
+    #about-display {
+      background: #181212;
+      padding: 20px;
+      margin: 20px auto;
+      max-width: 600px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      min-height: 50px;
+    }
+
+    textarea {
+      width: 100%;
+      max-width: 600px;
+      height: 100px;
+      padding: 10px;
+      margin-top: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      font-size: 1rem;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin-top: 10px;
+      border: none;
+      background-color: #007BFF;
+      color: #fff;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+ <h2>About Me</h2>
+  
+  <!-- This div displays the About text -->
+  <div id="about-display">
+    <!-- Default message -->
+    Your About section will appear here.
+  </div>
+  
+  <!-- Textarea for user input -->
+  <textarea id="about-input" placeholder="Write something about yourself..."></textarea>
+  
+  <br>
+  
+  <!-- Button to update About -->
+  <button onclick="updateAbout()">Save About</button>
+  <script>
+    function updateAbout() {
+      const aboutText = document.getElementById('about-input').value;
+      const aboutDisplay = document.getElementById('about-display');
+      
+      if (aboutText.trim() === "") {
+        aboutDisplay.textContent = "Please write something about yourself.";
+      } else {
+        aboutDisplay.textContent = aboutText;
+      }
+    }
+  </script>
+
+
+  </section>
+
+  <section id="projects">
+    <h2>My Projects</h2>
+    <div class="project-container">
+      <div class="project">
+        <h3>Project One</h3>
+        <p>Short description of the project.</p>
+      </div>
+      <div class="project">
+        <h3>Project Two</h3>
+        <p>Short description of the project.</p>
+      </div>
+      <div class="project">
+        <h3>Project Three</h3>
+        <p>Short description of the project.</p>
+      </div>
+    </div>
+
+    <!-- new lines -->
+ 
+    
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <form>
+      <input type="text" placeholder="Your Name" required/>
+      <input type="email" placeholder="Your Email" required/>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 My Portfolio</p>
+    <p>term of service and condition</p>
+    <p>contact me on : @ix_praveen_x2</p>
+    <p>contact no. 8302198876</p>
+  </footer>
+
+	
+<script src="/javascripts/feed.js"></script>
+</body>
+				  
+
+</html>

@@ -1,0 +1,132 @@
+/* Reset some defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: linear-gradient(135deg, #d53369, #daae51);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Container */
+.container {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 20px;
+  backdrop-filter: blur(10px);
+  padding: 40px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  max-width: 400px;
+  width: 90%;
+  text-align: center;
+  opacity: 0;
+  transform: translateY(50px);
+  transition: all 0.8s ease;
+}
+
+/* Show container */
+.container.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Logo */
+.img1 {
+  width: 80px;
+  margin-bottom: 20px;
+  animation: pop 1s ease forwards;
+}
+
+/* Header text */
+.header {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+/* Error message */
+.error {
+  background: rgba(255,0,0,0.1);
+  color: #ff4d4d;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 15px;
+}
+
+/* Inputs */
+form input.detail {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  transition: background 0.3s, transform 0.3s;
+}
+
+form input.detail:focus {
+  background: rgba(255,255,255,0.3);
+  transform: scale(1.02);
+  outline: none;
+}
+
+/* Submit button */
+.btn {
+  width: 100%;
+  padding: 12px;
+  background: #d53369;
+  border: none;
+  border-radius: 25px;
+  font-size: 1rem;
+  color: #fff;
+  cursor: pointer;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Links */
+a {
+  display: block;
+  color: #fff;
+  text-decoration: none;
+  margin-top: 10px;
+  transition: color 0.3s;
+}
+
+a:hover {
+  color: #ffe27a;
+}
+
+/* Footer */
+footer {
+  margin-top: 20px;
+  font-size: 0.85rem;
+  color: #ddd;
+}
+
+footer b {
+  color: #fff;
+}
+
+/* Pop animation for logo */
+@keyframes pop {
+  from {
+    transform: scale(0.5);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,34 @@
+const mongoose = require("mongoose");
+const users = require("./users");
+
+const PostSchema = new mongoose.Schema({
+  imageText: {
+    type: String,
+    required: true,
+  
+  },
+
+  Image:{
+    type: String
+  },
+  user:{
+    type : mongoose.Schema.Types.ObjectId,
+    ref:'User'
+  },
+
+  
+  createdAt: {
+    type: Date,
+    default: Date.now
+  },
+ 
+  
+  likes: [
+    {
+      type: Array,
+    default:[],
+
+    }
+  ]
+});
+module.exports = mongoose.model("Post", PostSchema);
